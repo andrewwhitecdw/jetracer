@@ -335,9 +335,9 @@ Follow these instructions to build JetRacer - Latrax Rally version.  After you'v
     > Ensure you cut the wires with enough length to reach the solder pads
 
 2. Strip the wires as indicated
-2. Apply solder to the two pads indicated
-3. Apply solder to the stripped wire leads
-4. Using pliers, hold the wires against the pads indicated and apply heat with the soldering iron
+3. Apply solder to the two pads indicated
+4. Apply solder to the stripped wire leads
+5. Using pliers, hold the wires against the pads indicated and apply heat with the soldering iron
 
 ### Step 7 - Reassemble RC transmitter
 
