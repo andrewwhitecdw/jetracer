@@ -37,7 +37,7 @@ This page lists the parts needed to build JetRacer - Tamiya TT02 version.  After
 
 | Part | Quantity | Cost | URL | Notes |
 |------|:----------:|:------:|-----|-------|
-| PWM Servo Motor Driver | 1 | $6.99 | [Amazon](https://amzn.to/317xYqr) |
+| PWM Servo Motor Driver | 1 | $6.99 | [Amazon](https://amzn.to/317xYqr) | |
 | RC Servo Multiplexer | 1 | $9.95 | [Pololu](https://www.pololu.com/product/2806) | |
 | Servo Extension Cable Pack | 1 | $5.91 | [Amazon](https://amzn.to/2SMnkSM) | Male to Male, 10cm |
 | Jumper Wire Pack | 1 | $6.98 | [Amazon](https://amzn.to/319x9NT) | Female to Female, > 10cm | |
