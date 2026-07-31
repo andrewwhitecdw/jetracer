@@ -85,7 +85,6 @@ class HeatmapGenerator():
         self.std = std
         self.idx0 = torch.linspace(-1.0, 1.0, self.shape[0]).reshape(self.shape[0], 1)
         self.idx1 = torch.linspace(-1.0, 1.0, self.shape[1]).reshape(1, self.shape[1])
-        self.std = std
         
     def generate_heatmap(self, xy):
         x = xy[0]
