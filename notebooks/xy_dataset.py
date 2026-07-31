@@ -24,6 +24,7 @@ class XYDataset(torch.utils.data.Dataset):
     def __getitem__(self, idx):
         ann = self.annotations[idx]
         image = cv2.imread(ann['image_path'], cv2.IMREAD_COLOR)
+        image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
         image = PIL.Image.fromarray(image)
         width = image.width
         height = image.height
