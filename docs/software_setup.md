@@ -90,7 +90,7 @@ After finishing these steps, you'll be all set to program JetRacer.  Once you're
     sudo python3 setup.py install
     ```
     
-2. Execute the following in a terminal to install the [JetRacer](http://github.com/NVIDIA-AI-IOT/jetracer) package
+3. Execute the following in a terminal to install the [JetRacer](http://github.com/NVIDIA-AI-IOT/jetracer) package
  
      ```bash
      cd $HOME
