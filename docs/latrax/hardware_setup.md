@@ -221,7 +221,7 @@ Follow these instructions to build JetRacer - Latrax Rally version.  After you'v
 
 1. Attach the camera to the Jetson Nano developer kit as indicated
 
-    > Be careful when loosing the camera connector to not break it
+    > Be careful when loosening the camera connector to not break it
     
 2. Attach the camera mount to the base plate using 4 ``M2x6mm`` screws
 3. Attach the camera to the camera mount using 4 ``M2x6mm`` screws
