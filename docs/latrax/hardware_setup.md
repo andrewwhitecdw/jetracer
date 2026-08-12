@@ -249,7 +249,7 @@ Follow these instructions to build JetRacer - Latrax Rally version.  After you'v
     
 ## Phase 4 - RC transmitter modification
 
-### Step 1 - Dissasmble radio
+### Step 1 - Disassemble radio
 
 <a></a>
 <img src="https://user-images.githubusercontent.com/25759564/60376010-fc77f000-99c0-11e9-9e2a-478a5da88062.JPG" height=128/>
