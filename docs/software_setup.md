@@ -1,6 +1,6 @@
 # Software Setup
 
-> If you have built a 3rd-pary Jetracer kit (other than our DIY vehicles based on Latrax Rally or Tamiya TT-02), the following method (and the SD card images) may not work. <br> **Please check the manufacture's instruction on its kit's specific software setup.**
+> If you have built a 3rd-party Jetracer kit (other than our DIY vehicles based on Latrax Rally or Tamiya TT-02), the following method (and the SD card images) may not work. <br> **Please check the manufacture's instruction on its kit's specific software setup.**
 
 After finishing these steps, you'll be all set to program JetRacer.  Once you're finished, run through the [examples](examples.md).
 
