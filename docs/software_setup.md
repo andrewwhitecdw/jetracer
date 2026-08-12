@@ -38,7 +38,7 @@ After finishing these steps, you'll be all set to program JetRacer.  Once you're
 4. On your Windows, Linux, or Mac machine, open a browser and navigate to ``192.168.55.1:8888``
 5. Sign in using the default password ``jetson``
 
-## Step 2 - Connect JetRacer to WiFi
+## Step 3 - Connect JetRacer to WiFi
 
 1. Open a terminal in Jupyter Lab by clicking ``File`` -> ``New`` -> ``Terminal``
 
