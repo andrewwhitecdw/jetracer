@@ -4,7 +4,6 @@ import glob
 import uuid
 import PIL.Image
 import torch.utils.data
-import subprocess
 import cv2
 import numpy as np
 
@@ -62,8 +61,7 @@ class XYDataset(torch.utils.data.Dataset):
         
     def save_entry(self, category, image, x, y):
         category_dir = os.path.join(self.directory, category)
-        if not os.path.exists(category_dir):
-            subprocess.call(['mkdir', '-p', category_dir])
+        os.makedirs(category_dir, exist_ok=True)
             
         filename = '%d_%d_%s.jpg' % (x, y, str(uuid.uuid1()))
         
